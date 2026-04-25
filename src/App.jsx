@@ -1,0 +1,27 @@
+import { BenefitsGridSection } from './components/BenefitsGridSection.jsx'
+import { FaqSection } from './components/FaqSection.jsx'
+import { FinalCtaSection } from './components/FinalCtaSection.jsx'
+import { HeroSection } from './components/HeroSection.jsx'
+import { PartnersTrustSection } from './components/PartnersTrustSection.jsx'
+import { PricingPlansSection } from './components/PricingPlansSection.jsx'
+import { SiteHeader } from './components/SiteHeader.jsx'
+import { WhyVideoSection } from './components/WhyVideoSection.jsx'
+
+function App() {
+  return (
+    <div className="flex min-h-dvh min-w-0 flex-col overflow-x-hidden bg-white">
+      <SiteHeader />
+      <main className="flex-1 bg-white">
+        <HeroSection />
+        <PartnersTrustSection />
+        <WhyVideoSection />
+        <BenefitsGridSection />
+        <PricingPlansSection />
+        <FaqSection />
+        <FinalCtaSection />
+      </main>
+    </div>
+  )
+}
+
+export default App
