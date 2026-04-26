@@ -40,7 +40,7 @@ export function SiteHeader() {
               href={getWhatsAppHref()}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex min-h-[3rem] min-w-0 max-w-full items-center justify-center gap-2.5 px-1 text-center text-white transition-[filter,transform] hover:brightness-[1.08] active:scale-[0.99] sm:min-h-[3.25rem] sm:gap-3 md:gap-3.5 lg:min-h-[3.5rem] lg:gap-4 xl:min-h-[3.75rem] xl:gap-[1.125rem] 2xl:min-h-16 2xl:gap-5 min-[1800px]:min-h-[4.25rem] min-[1800px]:gap-6"
+              className="whatsapp-link flex min-h-[3rem] min-w-0 max-w-full items-center justify-center gap-2.5 px-1 text-center text-white transition-[filter,transform] hover:brightness-[1.08] active:scale-[0.99] sm:min-h-[3.25rem] sm:gap-3 md:gap-3.5 lg:min-h-[3.5rem] lg:gap-4 xl:min-h-[3.75rem] xl:gap-[1.125rem] 2xl:min-h-16 2xl:gap-5 min-[1800px]:min-h-[4.25rem] min-[1800px]:gap-6"
             >
               <img
                 src="/ws.png"

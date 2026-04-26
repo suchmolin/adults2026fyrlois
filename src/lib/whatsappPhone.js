@@ -11,3 +11,9 @@ export function getWhatsAppPhoneDigits() {
 export function getWhatsAppHref() {
   return `https://wa.me/${getWhatsAppPhoneDigits()}`
 }
+
+/** Abre WhatsApp con texto prellenado (UTF-8). */
+export function getWhatsAppHrefWithText(message) {
+  const q = typeof message === 'string' ? encodeURIComponent(message) : ''
+  return q ? `${getWhatsAppHref()}?text=${q}` : getWhatsAppHref()
+}

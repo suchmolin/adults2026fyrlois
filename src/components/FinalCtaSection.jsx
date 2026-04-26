@@ -39,7 +39,7 @@ export function FinalCtaSection() {
               href={getWhatsAppHref()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-w-0 items-center justify-center gap-2.5 px-2 text-[clamp(1rem,0.9vw+0.72rem,1.6rem)] font-bold italic leading-none tracking-tight text-white transition-[filter,transform] hover:brightness-[1.08] active:scale-[0.99]"
+              className="whatsapp-link inline-flex min-w-0 items-center justify-center gap-2.5 px-2 text-[clamp(1rem,0.9vw+0.72rem,1.6rem)] font-bold italic leading-none tracking-tight text-white transition-[filter,transform] hover:brightness-[1.08] active:scale-[0.99]"
               >
               <img
                 src="/ws.png"

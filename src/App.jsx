@@ -5,6 +5,7 @@ import { HeroSection } from './components/HeroSection.jsx'
 import { PartnersTrustSection } from './components/PartnersTrustSection.jsx'
 import { PricingPlansSection } from './components/PricingPlansSection.jsx'
 import { SiteHeader } from './components/SiteHeader.jsx'
+import { WhatsAppFloatButton } from './components/WhatsAppFloatButton.jsx'
 import { WhyVideoSection } from './components/WhyVideoSection.jsx'
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
         <FaqSection />
         <FinalCtaSection />
       </main>
+      <WhatsAppFloatButton />
     </div>
   )
 }
