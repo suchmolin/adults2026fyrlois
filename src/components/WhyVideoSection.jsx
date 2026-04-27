@@ -23,16 +23,15 @@ export function WhyVideoSection() {
           </h2>
         </div>
 
-        <div className="w-full min-w-0 max-w-full lg:min-w-0">
-          <div
-            className="flex aspect-video w-full min-w-0 max-w-full items-center justify-center rounded-2xl bg-neutral-400 shadow-inner sm:rounded-3xl"
-            aria-label="Espacio reservado para video en proporción 16:9"
-          >
-            <span className="select-none text-center text-sm font-semibold uppercase tracking-[0.55em] text-white sm:text-base md:text-lg">
-              V&nbsp;I&nbsp;D&nbsp;E&nbsp;O
-            </span>
-          </div>
-        </div>
+        <img
+          src="/foto.png"
+          alt="FYR LOIS"
+          className="block h-auto w-full min-w-0 max-w-full lg:min-w-0"
+          width={2011}
+          height={927}
+          loading="lazy"
+          decoding="async"
+        />
       </div>
     </LandingSection>
   )

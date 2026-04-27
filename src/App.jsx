@@ -4,7 +4,9 @@ import { FinalCtaSection } from './components/FinalCtaSection.jsx'
 import { HeroSection } from './components/HeroSection.jsx'
 import { PartnersTrustSection } from './components/PartnersTrustSection.jsx'
 import { PricingPlansSection } from './components/PricingPlansSection.jsx'
+import { SedesSection } from './components/SedesSection.jsx'
 import { SiteHeader } from './components/SiteHeader.jsx'
+import { TestimonialsSection } from './components/TestimonialsSection.jsx'
 import { WhatsAppFloatButton } from './components/WhatsAppFloatButton.jsx'
 import { WhyVideoSection } from './components/WhyVideoSection.jsx'
 
@@ -18,6 +20,8 @@ function App() {
         <WhyVideoSection />
         <BenefitsGridSection />
         <PricingPlansSection />
+        <SedesSection />
+        <TestimonialsSection />
         <FaqSection />
         <FinalCtaSection />
       </main>
