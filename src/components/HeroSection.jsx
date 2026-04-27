@@ -1,4 +1,4 @@
-import { getWhatsAppHref } from '../lib/whatsappPhone.js'
+import { getWhatsAppDefaultCtaHref } from '../lib/whatsappPhone.js'
 import {
   landingMaxWidthBox,
   landingOverflow,
@@ -118,7 +118,7 @@ export function HeroSection() {
                     style={greenCtaStyle}
                   >
                     <a
-                      href={getWhatsAppHref()}
+                      href={getWhatsAppDefaultCtaHref()}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={`whatsapp-link inline-flex min-w-0 max-w-full items-center justify-center px-1 text-center text-[clamp(1.0625rem,3.4vw+0.58rem,1.35rem)] font-bold italic leading-snug tracking-tight text-white max-[380px]:whitespace-normal max-[380px]:text-balance sm:text-[clamp(1.0625rem,2.65vw+0.55rem,1.3rem)] sm:leading-tight sm:whitespace-nowrap ${heroTextShadow}`}

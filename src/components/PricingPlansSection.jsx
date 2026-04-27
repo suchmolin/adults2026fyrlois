@@ -1,4 +1,5 @@
 import { LandingSection } from './LandingSection.jsx'
+import { getWhatsAppDefaultCtaHref } from '../lib/whatsappPhone.js'
 
 const greenBuyButtonStyle = {
   backgroundImage: "url('/cuadroverde.png')",
@@ -75,13 +76,18 @@ function PlanCard({
         {discount}
       </p>
 
-      <div className="mt-4 inline-flex min-w-0 max-w-full px-8 py-2 sm:px-10 sm:py-2.5 md:px-12 md:py-3" style={buttonStyle}>
-        <button
-          type="button"
-          className="inline-flex min-w-0 items-center justify-center px-4 text-[clamp(1rem,1vw+0.7rem,1.3rem)] font-bold italic leading-none text-white"
+      <div
+        className="mt-4 inline-flex min-w-0 max-w-full px-8 py-2 sm:px-10 sm:py-2.5 md:px-12 md:py-3"
+        style={buttonStyle}
+      >
+        <a
+          href={getWhatsAppDefaultCtaHref()}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="whatsapp-link inline-flex min-w-0 items-center justify-center px-4 text-[clamp(1rem,1vw+0.7rem,1.3rem)] font-bold italic leading-none text-white"
         >
           Comprar
-        </button>
+        </a>
       </div>
     </article>
   )

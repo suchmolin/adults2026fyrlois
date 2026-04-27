@@ -1,10 +1,7 @@
-import { getWhatsAppHrefWithText } from '../lib/whatsappPhone.js'
-
-const DEFAULT_FLOAT_MESSAGE =
-  'Hola! quiero mas informacion de la promocion'
+import { getWhatsAppDefaultCtaHref } from '../lib/whatsappPhone.js'
 
 export function WhatsAppFloatButton() {
-  const href = getWhatsAppHrefWithText(DEFAULT_FLOAT_MESSAGE)
+  const href = getWhatsAppDefaultCtaHref()
 
   return (
     <a

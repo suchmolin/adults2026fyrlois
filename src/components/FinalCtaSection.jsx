@@ -1,4 +1,4 @@
-import { getWhatsAppHref } from '../lib/whatsappPhone.js'
+import { getWhatsAppDefaultCtaHref } from '../lib/whatsappPhone.js'
 
 const blueButtonStyle = {
   backgroundImage: "url('/whatsapp-pill-bg.png')",
@@ -36,7 +36,7 @@ export function FinalCtaSection() {
             style={blueButtonStyle}
             >
             <a
-              href={getWhatsAppHref()}
+              href={getWhatsAppDefaultCtaHref()}
               target="_blank"
               rel="noopener noreferrer"
               className="whatsapp-link inline-flex min-w-0 items-center justify-center gap-2.5 px-2 text-[clamp(1rem,0.9vw+0.72rem,1.6rem)] font-bold italic leading-none tracking-tight text-white transition-[filter,transform] hover:brightness-[1.08] active:scale-[0.99]"

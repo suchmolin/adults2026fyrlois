@@ -12,8 +12,15 @@ export function getWhatsAppHref() {
   return `https://wa.me/${getWhatsAppPhoneDigits()}`
 }
 
+export const WHATSAPP_DEFAULT_CTA_MESSAGE =
+  'Hola, estoy escribiendo para recibir mi clase gratis y interesado en registrarme al programa de inglés con Fyr Lois con el 25% de descuento'
+
 /** Abre WhatsApp con texto prellenado (UTF-8). */
 export function getWhatsAppHrefWithText(message) {
   const q = typeof message === 'string' ? encodeURIComponent(message) : ''
   return q ? `${getWhatsAppHref()}?text=${q}` : getWhatsAppHref()
+}
+
+export function getWhatsAppDefaultCtaHref() {
+  return getWhatsAppHrefWithText(WHATSAPP_DEFAULT_CTA_MESSAGE)
 }
