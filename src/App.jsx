@@ -2,6 +2,7 @@ import { BenefitsGridSection } from './components/BenefitsGridSection.jsx'
 import { FaqSection } from './components/FaqSection.jsx'
 import { FinalCtaSection } from './components/FinalCtaSection.jsx'
 import { HeroSection } from './components/HeroSection.jsx'
+import { PromoCounterSection } from './components/PromoCounterSection.jsx'
 import { PartnersTrustSection } from './components/PartnersTrustSection.jsx'
 import { PricingPlansSection } from './components/PricingPlansSection.jsx'
 import { SedesSection } from './components/SedesSection.jsx'
@@ -16,6 +17,7 @@ function App() {
       <SiteHeader />
       <main className="flex-1 bg-white">
         <HeroSection />
+        <PromoCounterSection />
         <PartnersTrustSection />
         <WhyVideoSection />
         <BenefitsGridSection />

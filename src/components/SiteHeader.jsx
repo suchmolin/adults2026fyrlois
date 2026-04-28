@@ -51,8 +51,8 @@ export function SiteHeader() {
                 decoding="async"
                 aria-hidden
               />
-              <span className="max-w-[min(100%,16rem)] text-[clamp(0.875rem,2.2vw+0.35rem,1.0625rem)] font-bold italic leading-tight tracking-tight sm:max-w-none sm:text-left sm:text-[clamp(0.9375rem,1.1vw+0.65rem,1.125rem)] md:text-[clamp(1rem,1vw+0.7rem,1.1875rem)] lg:text-[clamp(1.0625rem,0.85vw+0.72rem,1.3125rem)] xl:text-[clamp(1.125rem,0.75vw+0.78rem,1.4375rem)] 2xl:text-[clamp(1.1875rem,0.65vw+0.85rem,1.625rem)] min-[1800px]:text-[clamp(1.25rem,0.5vw+0.95rem,1.75rem)]">
-                Contáctanos vía WhatsApp
+              <span className="max-w-[min(100%,18rem)] text-[clamp(0.8125rem,1.9vw+0.32rem,1rem)] font-bold italic leading-tight tracking-tight sm:max-w-none sm:text-left sm:text-[clamp(0.875rem,1vw+0.58rem,1.0625rem)] md:text-[clamp(0.9375rem,0.9vw+0.62rem,1.125rem)] lg:text-[clamp(1rem,0.8vw+0.65rem,1.1875rem)] xl:text-[clamp(1.0625rem,0.72vw+0.68rem,1.25rem)] 2xl:text-[clamp(1.125rem,0.62vw+0.72rem,1.35rem)] min-[1800px]:text-[clamp(1.1875rem,0.5vw+0.8rem,1.5rem)]">
+                Agenda tu nivelación GRATIS
               </span>
             </a>
           </div>
